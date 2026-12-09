@@ -24,14 +24,14 @@ const c = settings.company;
 
       <h2>Kontakt</h2>
       <p>
-        Telefon: <Ph v={c.phone} /><br />
+        {c.phone && <>Telefon: <Ph v={c.phone} /><br /></>}
         E-Mail: <Ph v={c.email} />
       </p>
 
       <h2>Registereintrag</h2>
       <p><Ph v={c.register} /></p>
 
-      <h2>Umsatzsteuer-ID</h2>
+      <h2>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG</h2>
       <p><Ph v={c.vatId} /></p>
 
       <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>

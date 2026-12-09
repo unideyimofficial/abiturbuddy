@@ -18,18 +18,18 @@
     }
   ],
 
-  "contactEmail": "[PLATZHALTER: kontakt@abiturbuddy.de]",
+  "contactEmail": "arweneduservices@gmail.com",
 
   "company": {
     "name": "Arwen Education & Services UG (haftungsbeschränkt)",
-    "street": "[PLATZHALTER: Straße und Hausnummer]",
-    "city": "[PLATZHALTER: PLZ und Ort]",
-    "representative": "[PLATZHALTER: Vertretungsberechtigte Person]",
-    "email": "[PLATZHALTER: E-Mail-Adresse]",
-    "phone": "[PLATZHALTER: Telefonnummer]",
-    "register": "[PLATZHALTER: Registergericht und Registernummer, falls vorhanden]",
-    "vatId": "[PLATZHALTER: USt-IdNr. nach § 27a UStG, falls vorhanden]",
-    "contentResponsible": "[PLATZHALTER: Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV, Name und Anschrift]"
+    "street": "Büchel 51",
+    "city": "41460 Neuss",
+    "representative": "Züleyha Bayrak (Geschäftsführerin)",
+    "email": "arweneduservices@gmail.com",
+    "phone": "",
+    "register": "Handelsregister des Amtsgerichts Neuss, HRB 25365",
+    "vatId": "DE464264737",
+    "contentResponsible": "Züleyha Bayrak, Büchel 51, 41460 Neuss"
   },
 
   "formProcessor": "[PLATZHALTER: Dienst, der die Formulardaten empfängt und speichert, z. B. Name, Sitz, Serverstandort]",
