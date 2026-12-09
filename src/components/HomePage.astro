@@ -1,0 +1,240 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import LeadForm from './form/LeadForm.astro';
+import { content, routes, settings, visibleMentors, type Lang } from '../lib/i18n';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = content[lang];
+const prices = settings.prices as Record<string, string>;
+const parentsTrNote = 'trNote' in t.parents ? (t.parents as { trNote: string; trLink: string }) : null;
+---
+<Base lang={lang} title={t.meta.title} description={t.meta.description} page="home">
+  <!-- 1. Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1>{t.hero.title}</h1>
+        <p class="lead">{t.hero.subtitle}</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-large" href="#vorgespraech">{t.hero.cta}<Icon name="arrow" size={20} /></a>
+          <a class="btn btn-ghost btn-large" href="#so-funktionierts">{t.hero.secondary}</a>
+        </div>
+        <p class="hero-note">{t.hero.note}</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <!-- Decorative illustration of the weekly loop. No real data. -->
+        <svg viewBox="0 0 320 320" class="loop-art">
+          <circle cx="160" cy="160" r="112" class="loop-ring" />
+          <circle cx="160" cy="160" r="70" class="loop-core" />
+          <path d="M160 48a112 112 0 0 1 112 112" class="loop-arc a1" />
+          <path d="M272 160a112 112 0 0 1-112 112" class="loop-arc a2" />
+          <path d="M160 272A112 112 0 0 1 48 160" class="loop-arc a3" />
+          <path d="M48 160A112 112 0 0 1 160 48" class="loop-arc a4" />
+          <g class="loop-node n1"><circle cx="160" cy="48" r="26" /><path d="M150 44h20M150 52h12" /></g>
+          <g class="loop-node n2"><circle cx="272" cy="160" r="26" /><path d="M262 168l14-14 4 4-14 14h-4z" /></g>
+          <g class="loop-node n3"><circle cx="160" cy="272" r="26" /><path d="M150 272l7 7 13-14" /></g>
+          <g class="loop-node n4"><circle cx="48" cy="160" r="26" /><path d="M38 170v-8M48 170v-18M58 170v-12" /></g>
+          <text x="160" y="152" text-anchor="middle" class="loop-label">1×</text>
+          <text x="160" y="180" text-anchor="middle" class="loop-sub">{lang === 'de' ? 'pro Woche' : 'her hafta'}</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Problem -->
+  <section class="section" aria-labelledby="problem-title">
+    <div class="container">
+      <h2 id="problem-title">{t.problem.title}</h2>
+      <p class="section-intro">{t.problem.intro}</p>
+      <ol class="problem-list">
+        {t.problem.items.map((item, i) => (
+          <li class="card">
+            <span class="num" aria-hidden="true">{i + 1}</span>
+            <h3>{item.title}</h3>
+            <p>{item.text}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="section-cta"><a class="link-arrow" href="#vorgespraech">{t.hero.cta}<Icon name="arrow" size={18} /></a></p>
+    </div>
+  </section>
+
+  <!-- 3. So funktioniert's -->
+  <section class="section section-tint" id="so-funktionierts" aria-labelledby="how-title">
+    <div class="container">
+      <h2 id="how-title">{t.how.title}</h2>
+      <p class="section-intro">{t.how.intro}</p>
+      <div class="how-grid">
+        <div class="start-box">
+          <h3>{t.how.startTitle}</h3>
+          <ol class="start-list">
+            {t.how.start.map((s) => <li>{s}</li>)}
+          </ol>
+        </div>
+        <div>
+          <h3 class="week-title">{t.how.weekTitle}</h3>
+          <ol class="steps">
+            {t.how.steps.map((s, i) => (
+              <li class="step">
+                <span class="step-icon"><Icon name={s.icon} /></span>
+                <div>
+                  <h4><span class="step-num">{i + 1}.</span> {s.title}</h4>
+                  <p>{s.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Unterschied zu Nachhilfe -->
+  <section class="section" aria-labelledby="compare-title">
+    <div class="container">
+      <h2 id="compare-title">{t.compare.title}</h2>
+      <p class="section-intro">{t.compare.intro}</p>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              {t.compare.headers.map((h, i) =>
+                i === 0 ? <td></td> : <th scope="col" class={i === 2 ? 'us' : undefined}>{h}</th>
+              )}
+            </tr>
+          </thead>
+          <tbody>
+            {t.compare.rows.map((r) => (
+              <tr>
+                <th scope="row">{r[0]}</th>
+                <td data-label={t.compare.headers[1]}>{r[1]}</td>
+                <td data-label={t.compare.headers[2]} class="us">{r[2]}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Pakete -->
+  <section class="section section-tint" id="pakete" aria-labelledby="packages-title">
+    <div class="container">
+      <h2 id="packages-title">{t.packages.title}</h2>
+      <p class="section-intro">{t.packages.intro}</p>
+      <div class="packages">
+        {t.packages.items.map((p, i) => (
+          <article class={`package ${i === 1 ? 'package-accent' : ''}`}>
+            <h3>{p.name}</h3>
+            <p class="package-for">{p.for}</p>
+            {settings.showPrices ? (
+              <p class="price">
+                <span class="price-label">{t.packages.pilotPrice}</span>
+                <span class="price-value">{prices[p.id]}</span> <span class="price-unit">{t.packages.perMonth}</span>
+              </p>
+            ) : (
+              <p class="price price-hidden">{t.packages.priceHidden}</p>
+            )}
+            <ul class="features">
+              {p.features.map((f) => <li><Icon name="tick" size={20} /><span>{f}</span></li>)}
+            </ul>
+            <a class={`btn ${i === 1 ? 'btn-primary' : 'btn-outline'}`} href="#vorgespraech" data-package={p.id}>{t.packages.choose}</a>
+          </article>
+        ))}
+      </div>
+      <div class="package-notes">
+        <p>{t.packages.notIncluded}</p>
+        <p><strong>{t.packages.noPromise}</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Mentor:innen (only with real, approved data: settings.json → showMentors) -->
+  {visibleMentors.length > 0 && (
+    <section class="section" id="mentoren" aria-labelledby="mentors-title">
+      <div class="container">
+        <h2 id="mentors-title">{t.mentors.title}</h2>
+        <p class="section-intro">{t.mentors.intro}</p>
+        <ul class="mentor-grid">
+          {visibleMentors.map((m) => (
+            <li class="card mentor-card">
+              <span class="avatar" aria-hidden="true">{m.name.charAt(0)}</span>
+              <h3>{m.name}</h3>
+              <p>{m.studium}, {m.uni}</p>
+              {m.abiturNote && <p class="mentor-abi">{t.mentors.abiLabel}: {m.abiturNote}</p>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <!-- 7. Für Eltern -->
+  <section class="section" id="eltern" aria-labelledby="parents-title">
+    <div class="container parents">
+      <div class="parents-icon" aria-hidden="true"><Icon name="chat" size={56} /></div>
+      <div>
+        <h2 id="parents-title">{t.parents.title}</h2>
+        <p class="section-intro">{t.parents.text}</p>
+        <ul class="checks">
+          {t.parents.points.map((p) => <li><Icon name="tick" size={20} /><span>{p}</span></li>)}
+        </ul>
+        {parentsTrNote && (
+          <aside class="tr-note" lang="tr">
+            <p>{parentsTrNote.trNote}</p>
+            <a class="link-arrow" href={routes.home.tr} hreflang="tr">{parentsTrNote.trLink}<Icon name="arrow" size={18} /></a>
+          </aside>
+        )}
+        <p class="section-cta"><a class="btn btn-primary" href="#vorgespraech">{t.hero.cta}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FAQ -->
+  <section class="section section-tint" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <h2 id="faq-title">{t.faq.title}</h2>
+      <div class="faq">
+        {t.faq.items.map((item) => (
+          <details>
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Vorgespräch-Formular -->
+  <section class="section form-section" id="vorgespraech" aria-labelledby="form-title">
+    <div class="container narrow">
+      <h2 id="form-title">{t.form.title}</h2>
+      <p class="section-intro">{t.form.intro}</p>
+      <LeadForm lang={lang} />
+    </div>
+  </section>
+
+  <!-- 10. Mentor:in werden -->
+  <section class="section mentor-teaser" aria-labelledby="mentor-teaser-title">
+    <div class="container teaser-inner">
+      <div>
+        <h2 id="mentor-teaser-title">{t.mentorTeaser.title}</h2>
+        <p>{t.mentorTeaser.text}</p>
+      </div>
+      <a class="btn btn-light btn-large" href={routes.mentor[lang]}>{t.mentorTeaser.cta}<Icon name="arrow" size={20} /></a>
+    </div>
+  </section>
+</Base>
+
+<script>
+  // "Vorgespräch anfragen" on a package card preselects that package in the form.
+  document.querySelectorAll<HTMLAnchorElement>('a[data-package]').forEach((a) => {
+    a.addEventListener('click', () => {
+      const select = document.querySelector<HTMLSelectElement>('#vg-package');
+      if (select) select.value = a.dataset.package ?? '';
+    });
+  });
+</script>

@@ -1,0 +1,310 @@
+{
+  "lang": "de",
+  "meta": {
+    "title": "AbiturBuddy – Mentoring für die Oberstufe in NRW",
+    "description": "Ein Mentor, der sein Abitur mit Top-Note gemacht hat, plant mit dir jede Woche, was du lernst, und bleibt dran. Pilot in NRW, kostenloses Vorgespräch."
+  },
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "how": "So funktioniert's",
+    "packages": "Pakete",
+    "faq": "FAQ",
+    "cta": "Vorgespräch",
+    "langLabel": "Sprache",
+    "langSwitch": "Türkçe",
+    "langSwitchShort": "TR",
+    "home": "AbiturBuddy Startseite"
+  },
+  "hero": {
+    "eyebrow": "Pilot in NRW · Plätze begrenzt",
+    "title": "Kein Nachhilfe-Unterricht. Ein Mentor, der mit dir plant und dranbleibt.",
+    "subtitle": "Du bekommst einen Mentor, der sein Abitur mit sehr guter Note gemacht hat und jetzt studiert. Ihr plant jede Woche zusammen, was du lernst, und er schaut mit dir, ob es geklappt hat.",
+    "cta": "Kostenloses Vorgespräch",
+    "secondary": "So funktioniert's",
+    "note": "20 Minuten, per Video, unverbindlich."
+  },
+  "problem": {
+    "title": "Ab der Oberstufe zählt jede Note",
+    "intro": "Der größte Teil deines Abi-Schnitts entsteht nicht in den Prüfungen, sondern in den Kursnoten der letzten zwei Jahre.",
+    "items": [
+      {
+        "title": "Die Noten zählen ab Q1",
+        "text": "Jede Klausur und deine mündliche Note gehen in den Schnitt ein. Ein schlechtes Halbjahr lässt sich später kaum ausgleichen."
+      },
+      {
+        "title": "Ohne Plan wird es Last-Minute",
+        "text": "Mehrere Klausuren in einer Woche, dazu Referate und Hausaufgaben: Wer nicht vorausplant, lernt am Abend vorher."
+      },
+      {
+        "title": "Wichtige Entscheidungen kommen früh",
+        "text": "Welche Leistungskurse du wählst und worauf du dich konzentrierst, entscheidet mit, welcher Schnitt am Ende möglich ist."
+      }
+    ]
+  },
+  "how": {
+    "title": "So funktioniert's",
+    "intro": "Nach einem kurzen Start läuft jede Woche derselbe Rhythmus in vier Schritten.",
+    "startTitle": "Der Start (erste Woche)",
+    "start": [
+      "Kostenloses Vorgespräch mit dir und deinen Eltern, 20 Minuten",
+      "Wir suchen einen Mentor passend zu deinen Kursen und deinem Ziel",
+      "Ihr schaut euch Noten, Kurswahl und Klausurplan an und legt deinen Ziel-Schnitt fest"
+    ],
+    "weekTitle": "Jede Woche",
+    "steps": [
+      {
+        "icon": "plan",
+        "title": "Planen",
+        "text": "Im Videocall plant ihr deine Lernwoche: was, wann und wie viel."
+      },
+      {
+        "icon": "work",
+        "title": "Lernen",
+        "text": "Du arbeitest den Plan ab und schickst jeden Tag eine kurze Nachricht, was du geschafft hast."
+      },
+      {
+        "icon": "check",
+        "title": "Dranbleiben",
+        "text": "Dein Mentor schaut unter der Woche drauf und passt den Plan an, wenn es irgendwo hakt."
+      },
+      {
+        "icon": "review",
+        "title": "Auswerten",
+        "text": "Am Ende der Woche vergleicht ihr Plan und Ergebnis. Deine Eltern bekommen einen kurzen Bericht."
+      }
+    ]
+  },
+  "compare": {
+    "title": "Was anders ist als Nachhilfe",
+    "intro": "Nachhilfe erklärt dir den Stoff. AbiturBuddy sorgt dafür, dass du weißt, was du wann lernst, und dass du es auch machst.",
+    "headers": ["", "Nachhilfe", "AbiturBuddy"],
+    "rows": [
+      ["Was du bekommst", "Unterrichtsstunden, Stoff erklärt", "Plan, Begleitung, Strategie"],
+      ["Wer begleitet dich", "Lehrkraft oder Schüler:in, die Nachhilfe gibt", "Mentor mit sehr gutem Abitur, der jetzt studiert"],
+      ["Wann es losgeht", "Wenn die Noten schon schlechter sind", "Am Anfang der Oberstufe, bevor es eng wird"],
+      ["Was deine Eltern sehen", "Eine Rechnung", "Einen regelmäßigen Bericht"],
+      ["Bezahlung", "Pro Stunde", "Monatliches Abo"]
+    ]
+  },
+  "packages": {
+    "title": "Zwei Pakete",
+    "intro": "Beide Pakete laufen im gleichen Wochenrhythmus. Der Unterschied liegt in der Betreuung und in der Strategie für dein Wunschstudium.",
+    "perMonth": "/ Monat",
+    "pilotPrice": "Pilotpreis",
+    "priceHidden": "Den Preis besprechen wir im kostenlosen Vorgespräch.",
+    "choose": "Vorgespräch anfragen",
+    "items": [
+      {
+        "id": "basis",
+        "name": "Basis",
+        "for": "Für alle in der Oberstufe",
+        "features": [
+          "Mentor mit sehr gutem Abitur, der jetzt studiert",
+          "1 Videocall pro Woche (30 Min.)",
+          "Wochenplan und Nachfragen per Nachricht unter der Woche",
+          "Vorbereitungsplan vor jeder Klausur",
+          "Bericht an die Eltern zweimal im Monat, auf Türkisch"
+        ]
+      },
+      {
+        "id": "ziel",
+        "name": "Zielstudium",
+        "for": "Für alle, die Medizin, Zahnmedizin, Pharmazie oder Psychologie studieren wollen",
+        "features": [
+          "Mentor, der genau dieses Fach studiert",
+          "1 Videocall pro Woche (45 Min.)",
+          "Wochenplan und Nachfragen per Nachricht unter der Woche",
+          "Notenstrategie für zwei Jahre und Beratung zur Kurswahl",
+          "Bewerbungsstrategie: welche Uni, welche Quote",
+          "Wöchentlicher Bericht an die Eltern, auf Türkisch"
+        ]
+      }
+    ],
+    "notIncluded": "Nicht enthalten: Unterricht und Stoffvermittlung. Wenn du in einem Fach Nachhilfe brauchst, sagt dein Mentor deinen Eltern Bescheid.",
+    "noPromise": "Wir versprechen keine Noten. Wir versprechen einen festen Plan, regelmäßige Begleitung und ehrliche Berichte."
+  },
+  "mentors": {
+    "title": "Die Mentor:innen",
+    "intro": "Alle haben ihr Abitur in Deutschland mit sehr guter Note gemacht und studieren jetzt.",
+    "abiLabel": "Abitur"
+  },
+  "parents": {
+    "title": "Für Eltern",
+    "text": "Eltern entscheiden mit, deshalb halten wir sie auf dem Laufenden: Sie bekommen regelmäßig einen kurzen Bericht, was geplant war und was geschafft wurde. Das Gespräch mit den Eltern läuft auf Türkisch, mit dir auf Deutsch.",
+    "points": [
+      "Berichte an die Eltern auf Türkisch",
+      "Ansprechpartner für Fragen zum Oberstufen-System",
+      "Kein Ergebnisversprechen, sondern Transparenz"
+    ],
+    "trNote": "Velilere not: Bu sayfanın velilere yönelik Türkçe sürümü var. Hizmeti, raporları ve ön görüşmeyi orada Türkçe anlatıyoruz.",
+    "trLink": "Türkçe sayfaya git"
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Gebt ihr Nachhilfe?",
+        "a": "Nein. Dein Mentor erklärt keinen Stoff, sondern plant mit dir, was du wann lernst, und bleibt dran. Wenn du in einem Fach Unterricht brauchst, sagt er das offen deinen Eltern."
+      },
+      {
+        "q": "In welchen Bundesländern gibt es AbiturBuddy?",
+        "a": "Im Pilot nur in Nordrhein-Westfalen, weil die Abitur-Regeln von Land zu Land unterschiedlich sind. Wenn du in einem anderen Bundesland wohnst, kannst du dich trotzdem melden. Wir sagen dir Bescheid, sobald es bei dir losgeht."
+      },
+      {
+        "q": "Für welche Klassenstufen ist das gedacht?",
+        "a": "Am meisten bringt es ab dem Ende der 10. Klasse und in der EF oder Q1, also bevor die Noten in den Schnitt zählen. In der Q2 ist weniger Zeit, um noch etwas zu ändern, aber ein Gespräch lohnt sich trotzdem."
+      },
+      {
+        "q": "Wie werden die Mentor:innen ausgewählt?",
+        "a": "Sie haben ihr Abitur in Deutschland mit sehr guter Note gemacht und studieren jetzt. Wir prüfen das Abiturzeugnis, führen ein Probegespräch und verlangen ein erweitertes Führungszeugnis. Vor dem Start bekommen sie eine Einführung in unseren Wochenrhythmus."
+      },
+      {
+        "q": "Wie läuft die Kommunikation ab?",
+        "a": "Per Videocall, Nachrichten und einem gemeinsamen Wochenplan. Gespräche finden nur über Kanäle statt, die wir festlegen und dokumentieren."
+      },
+      {
+        "q": "Wie kann ich kündigen?",
+        "a": "[PLATZHALTER: Kündigungsfrist und Mindestlaufzeit festlegen, z. B. „monatlich kündbar“.] Die genauen Bedingungen besprechen wir im Vorgespräch, bevor ihr euch entscheidet."
+      },
+      {
+        "q": "Was passiert mit unseren Daten?",
+        "a": "Wir fragen im Formular nur nach den Angaben, die wir für das Vorgespräch brauchen, also nicht nach deinem Namen oder Geburtsdatum. Es gibt keine Tracking-Cookies und keine Werbe-Tools. Mehr dazu in der Datenschutzerklärung."
+      },
+      {
+        "q": "Was kostet das Vorgespräch?",
+        "a": "Nichts. Es dauert etwa 20 Minuten, findet per Video statt und verpflichtet zu nichts."
+      }
+    ]
+  },
+  "form": {
+    "title": "Kostenloses Vorgespräch anfragen",
+    "intro": "Dieses Formular füllen deine Eltern aus. Wir melden uns innerhalb von 2 Werktagen.",
+    "fields": {
+      "parentName": "Name des Elternteils",
+      "email": "E-Mail",
+      "phone": "Telefonnummer",
+      "grade": "Klassenstufe",
+      "state": "Bundesland",
+      "package": "Interesse an",
+      "goal": "Wunschstudium",
+      "goalHint": "Optional, z. B. Medizin",
+      "language": "Bevorzugte Sprache für das Gespräch"
+    },
+    "gradeOptions": ["10", "EF", "Q1", "Q2"],
+    "packageOptions": [
+      { "value": "basis", "label": "Basis" },
+      { "value": "ziel", "label": "Zielstudium" },
+      { "value": "unsicher", "label": "Noch unsicher" }
+    ],
+    "languageOptions": [
+      { "value": "de", "label": "Deutsch" },
+      { "value": "tr", "label": "Türkisch" }
+    ],
+    "select": "Bitte wählen",
+    "consent": "Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. Details in der",
+    "consentLink": "Datenschutzerklärung",
+    "submit": "Vorgespräch anfragen",
+    "sending": "Wird gesendet …",
+    "required": "Pflichtfeld",
+    "errors": {
+      "required": "Bitte fülle dieses Feld aus.",
+      "email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "phone": "Bitte gib eine gültige Telefonnummer ein.",
+      "consent": "Bitte bestätige die Einwilligung.",
+      "summary": "Bitte prüfe die markierten Felder.",
+      "send": "Das hat leider nicht geklappt. Bitte versuch es noch einmal oder schreib uns eine E-Mail."
+    },
+    "successTitle": "Danke, die Anfrage ist da!",
+    "successText": "Wir rufen innerhalb von 2 Werktagen an, um einen Termin für das Vorgespräch zu finden.",
+    "notConfigured": "Hinweis für die Entwicklung: FORM_ENDPOINT ist nicht gesetzt, die Daten wurden nicht gesendet."
+  },
+  "mentorTeaser": {
+    "title": "Mentor:in werden",
+    "text": "Du hast dein Abitur in Deutschland mit sehr guter Note gemacht, studierst und sprichst auch Türkisch? Dann begleite Schüler:innen durch die Oberstufe.",
+    "cta": "Mehr erfahren und bewerben"
+  },
+  "footer": {
+    "tagline": "Mentoring für die Oberstufe. Pilot in NRW.",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "mentor": "Mentor:in werden",
+    "contact": "Kontakt"
+  },
+  "mentorPage": {
+    "meta": {
+      "title": "Mentor:in werden – AbiturBuddy",
+      "description": "Begleite Schüler:innen in der Oberstufe mit Wochenplan und Strategie. Für Studierende mit sehr gutem Abitur aus Deutschland, die auch Türkisch sprechen."
+    },
+    "eyebrow": "Für Studierende",
+    "title": "Werde Mentor:in bei AbiturBuddy",
+    "intro": "Du weißt, wie die Oberstufe läuft, weil du sie selbst gut geschafft hast. Als Mentor:in planst du mit Schüler:innen jede Woche ihr Lernen, bleibst dran und sprichst mit den Eltern.",
+    "whoTitle": "Wen wir suchen",
+    "who": [
+      "Abitur in Deutschland, Schnitt 1,5 oder besser",
+      "Oberstufe in Deutschland besucht",
+      "Du studierst gerade",
+      "Fließendes Deutsch und genug Türkisch, um mit Eltern zu sprechen",
+      "Erweitertes Führungszeugnis, weil du mit Minderjährigen arbeitest"
+    ],
+    "whatTitle": "Was du machst",
+    "what": [
+      "1 Videocall pro Woche mit jeder Schülerin, jedem Schüler",
+      "Wochenplan erstellen und unter der Woche nachhaken",
+      "Kurze Berichte an die Eltern",
+      "Höchstens 5 bis 6 Schüler:innen gleichzeitig"
+    ],
+    "processTitle": "So läuft die Bewerbung",
+    "process": [
+      "Formular ausfüllen",
+      "Wir prüfen dein Abiturzeugnis",
+      "Probegespräch per Video",
+      "Kurze Einführung (1–2 Stunden) und Mentor-Handbuch"
+    ],
+    "formTitle": "Bewerbung",
+    "formIntro": "Wir melden uns innerhalb von 2 Werktagen.",
+    "fields": {
+      "name": "Name",
+      "email": "E-Mail",
+      "uni": "Universität",
+      "subject": "Studiengang",
+      "abiYear": "Abiturjahr",
+      "abiGrade": "Abiturnote",
+      "abiGradeHint": "z. B. 1,3",
+      "state": "Bundesland deines Abiturs",
+      "turkish": "Türkischkenntnisse"
+    },
+    "turkishOptions": [
+      { "value": "muttersprache", "label": "Muttersprache" },
+      { "value": "fliessend", "label": "Fließend" },
+      { "value": "gut", "label": "Gut" },
+      { "value": "grundkenntnisse", "label": "Grundkenntnisse" },
+      { "value": "keine", "label": "Keine" }
+    ],
+    "errors": {
+      "abiYear": "Bitte gib ein Jahr wie 2023 ein.",
+      "abiGrade": "Bitte gib eine Note zwischen 1,0 und 4,0 ein, z. B. 1,3."
+    },
+    "submit": "Bewerbung senden",
+    "successTitle": "Danke für deine Bewerbung!",
+    "successText": "Wir melden uns innerhalb von 2 Werktagen bei dir.",
+    "back": "Zurück zur Startseite"
+  },
+  "states": [
+    "Baden-Württemberg",
+    "Bayern",
+    "Berlin",
+    "Brandenburg",
+    "Bremen",
+    "Hamburg",
+    "Hessen",
+    "Mecklenburg-Vorpommern",
+    "Niedersachsen",
+    "Nordrhein-Westfalen",
+    "Rheinland-Pfalz",
+    "Saarland",
+    "Sachsen",
+    "Sachsen-Anhalt",
+    "Schleswig-Holstein",
+    "Thüringen"
+  ]
+}

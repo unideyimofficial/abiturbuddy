@@ -1,0 +1,308 @@
+{
+  "lang": "tr",
+  "meta": {
+    "title": "AbiturBuddy – Oberstufe'deki çocuğunuz için mentorluk (NRW)",
+    "description": "Çocuğunuz, Abitur'u yüksek notla bitirmiş bir üniversite öğrencisiyle her hafta çalışma planı yapar. Siz de her hafta ne olduğunu Türkçe öğrenirsiniz. NRW'de pilot, ücretsiz ön görüşme."
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "how": "Nasıl çalışır",
+    "packages": "Paketler",
+    "faq": "Sorular",
+    "cta": "Ön görüşme",
+    "langLabel": "Dil",
+    "langSwitch": "Deutsch",
+    "langSwitchShort": "DE",
+    "home": "AbiturBuddy ana sayfa"
+  },
+  "hero": {
+    "eyebrow": "NRW'de pilot · Kontenjan sınırlı",
+    "title": "Çocuğunuzun yanında Oberstufe sistemini bilen biri olsun.",
+    "subtitle": "AbiturBuddy ders anlatmaz, çalışmayı yönetir. Çocuğunuz, Abitur'u yüksek notla bitirmiş bir üniversite öğrencisiyle her hafta plan yapar. Siz de her hafta ne yapıldığını Türkçe öğrenirsiniz.",
+    "cta": "Ücretsiz ön görüşme",
+    "secondary": "Nasıl çalışır",
+    "note": "20 dakika, görüntülü, hiçbir yükümlülüğü yok."
+  },
+  "problem": {
+    "title": "Oberstufe'de her not ortalamaya sayılır",
+    "intro": "Abitur ortalamasının büyük kısmı final sınavlarından değil, son iki yılın ders notlarından gelir. Çoğu aile bunu geç fark eder.",
+    "items": [
+      {
+        "title": "Notlar Q1'den itibaren sayılır",
+        "text": "Her Klausur ve sözlü not (mündliche Note) ortalamaya girer. Kötü geçen bir dönemi sonradan telafi etmek zordur."
+      },
+      {
+        "title": "Plansız çalışma son geceye kalır",
+        "text": "Aynı haftaya birkaç Klausur, sunum ve ödev denk gelir. Önceden plan yapmayan öğrenci sınavdan önceki akşam çalışır."
+      },
+      {
+        "title": "Önemli kararlar erken verilir",
+        "text": "Hangi Leistungskurs'ların seçildiği ve nelere ağırlık verildiği, sonunda hangi ortalamanın mümkün olduğunu belirler."
+      }
+    ]
+  },
+  "how": {
+    "title": "Nasıl çalışır",
+    "intro": "Kısa bir başlangıçtan sonra her hafta aynı dört adım tekrarlanır.",
+    "startTitle": "Başlangıç (ilk hafta)",
+    "start": [
+      "Sizinle ve çocuğunuzla 20 dakikalık ücretsiz ön görüşme",
+      "Çocuğunuzun derslerine ve hedefine uygun bir mentor seçilir",
+      "Mevcut notlar, ders seçimi ve Klausur takvimi çıkarılır, hedef ortalama belirlenir"
+    ],
+    "weekTitle": "Her hafta",
+    "steps": [
+      {
+        "icon": "plan",
+        "title": "Plan",
+        "text": "Mentor ve öğrenci görüntülü görüşmede haftanın çalışma planını yapar."
+      },
+      {
+        "icon": "work",
+        "title": "Çalışma",
+        "text": "Öğrenci planı uygular ve her gün ne yaptığını kısa bir mesajla bildirir."
+      },
+      {
+        "icon": "check",
+        "title": "Takip",
+        "text": "Mentor hafta içinde kontrol eder, takılınan yerde planı düzeltir."
+      },
+      {
+        "icon": "review",
+        "title": "Değerlendirme",
+        "text": "Hafta sonunda plan ile yapılan karşılaştırılır ve size Türkçe rapor gider."
+      }
+    ]
+  },
+  "compare": {
+    "title": "Özel dersten (Nachhilfe) farkı",
+    "intro": "Özel ders konuyu anlatır. AbiturBuddy ise çocuğunuzun neyi ne zaman çalışacağını planlar ve çalışıp çalışmadığını takip eder.",
+    "headers": ["", "Nachhilfe (özel ders)", "AbiturBuddy"],
+    "rows": [
+      ["Ne alırsınız", "Ders saati, konu anlatımı", "Plan, takip, strateji"],
+      ["Kim verir", "Öğretmen veya ders veren öğrenci", "Abitur'u yüksek notla bitirmiş mentor"],
+      ["Ne zaman başlar", "Notlar düştüğünde", "Oberstufe başında, notlar düşmeden"],
+      ["Siz ne görürsünüz", "Fatura", "Düzenli rapor"],
+      ["Ödeme", "Saat başı", "Aylık abonelik"]
+    ]
+  },
+  "packages": {
+    "title": "İki paket",
+    "intro": "İki pakette de aynı haftalık döngü uygulanır. Fark, görüşme süresinde, rapor sıklığında ve hedef bölüm stratejisindedir.",
+    "perMonth": "/ ay",
+    "pilotPrice": "Pilot fiyatı",
+    "priceHidden": "Ücreti ücretsiz ön görüşmede konuşuyoruz.",
+    "choose": "Ön görüşme isteyin",
+    "items": [
+      {
+        "id": "basis",
+        "name": "Temel",
+        "for": "Oberstufe'deki her öğrenci için",
+        "features": [
+          "Abitur'u yüksek notla bitirmiş üniversite öğrencisi mentor",
+          "Haftada 1 görüntülü görüşme (30 dk)",
+          "Haftalık plan, hafta içi mesajla takip",
+          "Her Klausur öncesi hazırlık planı",
+          "Size ayda 2 kez Türkçe rapor"
+        ]
+      },
+      {
+        "id": "ziel",
+        "name": "Hedef Bölüm",
+        "for": "Tıp, diş hekimliği, eczacılık veya psikoloji hedefleyenler için",
+        "features": [
+          "Hedeflenen bölümde okuyan mentor",
+          "Haftada 1 görüntülü görüşme (45 dk)",
+          "Haftalık plan, hafta içi mesajla takip",
+          "İki yıllık not ve ders seçimi stratejisi",
+          "Başvuru stratejisi: hangi üniversite, hangi kontenjan",
+          "Size her hafta Türkçe rapor"
+        ]
+      }
+    ],
+    "notIncluded": "Pakette olmayanlar: konu anlatımı ve ders saati. Çocuğunuzun bir derste özel derse ihtiyacı varsa mentor bunu size açıkça söyler.",
+    "noPromise": "Not garantisi vermiyoruz. Söz verdiğimiz şey düzenli plan, takip ve şeffaf rapordur."
+  },
+  "mentors": {
+    "title": "Mentorlar",
+    "intro": "Hepsi Abitur'u Almanya'da yüksek notla bitirdi ve şu an üniversitede okuyor.",
+    "abiLabel": "Abitur notu"
+  },
+  "parents": {
+    "title": "Veliler için",
+    "text": "Kararı siz veriyorsunuz, bu yüzden sizi sürecin dışında bırakmıyoruz. Çocuğunuzla mentor Almanca konuşur, sizinle iletişim Türkçe yürür. Raporda o hafta neyin planlandığını, neyin yapıldığını ve nerede zorlanıldığını görürsünüz.",
+    "points": [
+      "Düzenli Türkçe rapor",
+      "Oberstufe sistemi, ders seçimi ve not hesabı hakkında sorularınıza Türkçe cevap",
+      "Sonuç vaadi yerine şeffaflık"
+    ]
+  },
+  "faq": {
+    "title": "Sık sorulan sorular",
+    "items": [
+      {
+        "q": "Ders veriyor musunuz?",
+        "a": "Hayır. Mentor konu anlatmaz; çocuğunuzla neyi ne zaman çalışacağını planlar ve takip eder. Bir derste özel derse ihtiyaç varsa bunu size açıkça söyler."
+      },
+      {
+        "q": "Hangi eyaletlerde hizmet veriyorsunuz?",
+        "a": "Pilot döneminde yalnızca Kuzey Ren-Vestfalya'da (NRW). Abitur kuralları eyaletten eyalete değiştiği için tek eyaletle başlıyoruz. Başka bir eyaletteyseniz yine de başvurabilirsiniz; sizin eyaletinizde başladığımızda haber veririz."
+      },
+      {
+        "q": "Hangi sınıflar için uygun?",
+        "a": "En çok fayda, 10. sınıfın sonunda ve EF ya da Q1'de, yani notlar ortalamaya sayılmaya başlamadan önce sağlanır. Q2'de değiştirilebilecek şey daha sınırlıdır, ama bir görüşme yine de faydalı olabilir."
+      },
+      {
+        "q": "Mentorlar nasıl seçiliyor?",
+        "a": "Abitur'u Almanya'da yüksek notla bitirmiş ve şu an üniversitede okuyan öğrenciler arasından seçiyoruz. Abitur belgesini kontrol ediyor, deneme görüşmesi yapıyor ve reşit olmayanlarla çalıştıkları için genişletilmiş adli sicil belgesi (erweitertes Führungszeugnis) istiyoruz."
+      },
+      {
+        "q": "Görüşmeler nasıl yapılıyor?",
+        "a": "Görüntülü görüşme, mesajlaşma ve ortak bir haftalık plan üzerinden. Görüşmeler yalnızca bizim belirlediğimiz ve kayıt altında tuttuğumuz kanallardan yapılır."
+      },
+      {
+        "q": "İptal koşulları nedir?",
+        "a": "[YER TUTUCU: İptal süresi ve asgari süre belirlenecek, ör. „her ay iptal edilebilir“.] Kesin koşulları, karar vermenizden önce ön görüşmede konuşuyoruz."
+      },
+      {
+        "q": "Verilerimiz ne oluyor?",
+        "a": "Formda yalnızca ön görüşme için gereken bilgileri istiyoruz; çocuğunuzun adını veya doğum tarihini sormuyoruz. Sitede izleme çerezi ve reklam aracı yoktur. Ayrıntılar Gizlilik Politikası'nda (Datenschutzerklärung)."
+      },
+      {
+        "q": "Ön görüşme ücretli mi?",
+        "a": "Hayır, ücretsizdir. Yaklaşık 20 dakika sürer, görüntülü yapılır ve hiçbir yükümlülük doğurmaz."
+      }
+    ]
+  },
+  "form": {
+    "title": "Ücretsiz ön görüşme isteyin",
+    "intro": "Formu siz, veli olarak doldurun. 2 iş günü içinde sizi arıyoruz.",
+    "fields": {
+      "parentName": "Adınız soyadınız",
+      "email": "E-posta",
+      "phone": "Telefon numaranız",
+      "grade": "Çocuğunuzun sınıfı",
+      "state": "Eyalet",
+      "package": "İlgilendiğiniz paket",
+      "goal": "Hedef bölüm",
+      "goalHint": "İsteğe bağlı, ör. tıp",
+      "language": "Görüşme için tercih ettiğiniz dil"
+    },
+    "gradeOptions": ["10", "EF", "Q1", "Q2"],
+    "packageOptions": [
+      { "value": "basis", "label": "Temel" },
+      { "value": "ziel", "label": "Hedef Bölüm" },
+      { "value": "unsicher", "label": "Henüz karar vermedim" }
+    ],
+    "languageOptions": [
+      { "value": "tr", "label": "Türkçe" },
+      { "value": "de", "label": "Almanca" }
+    ],
+    "select": "Seçiniz",
+    "consent": "Bilgilerimin bu talebin işlenmesi için saklanmasını kabul ediyorum. Ayrıntılar:",
+    "consentLink": "Gizlilik Politikası",
+    "submit": "Ön görüşme isteyin",
+    "sending": "Gönderiliyor …",
+    "required": "Zorunlu alan",
+    "errors": {
+      "required": "Lütfen bu alanı doldurun.",
+      "email": "Lütfen geçerli bir e-posta adresi girin.",
+      "phone": "Lütfen geçerli bir telefon numarası girin.",
+      "consent": "Lütfen onay kutusunu işaretleyin.",
+      "summary": "Lütfen işaretli alanları kontrol edin.",
+      "send": "Gönderim başarısız oldu. Lütfen tekrar deneyin veya bize e-posta yazın."
+    },
+    "successTitle": "Teşekkürler, talebiniz bize ulaştı!",
+    "successText": "Ön görüşme için bir zaman belirlemek üzere 2 iş günü içinde sizi arıyoruz.",
+    "notConfigured": "Geliştirme notu: FORM_ENDPOINT ayarlanmadı, veriler gönderilmedi."
+  },
+  "mentorTeaser": {
+    "title": "Mentor olun",
+    "text": "Abitur'u Almanya'da yüksek notla bitirdiniz, üniversitede okuyorsunuz ve Türkçe de konuşuyorsunuz? Öğrencilere Oberstufe boyunca eşlik edin.",
+    "cta": "Ayrıntılar ve başvuru"
+  },
+  "footer": {
+    "tagline": "Oberstufe için mentorluk. NRW'de pilot.",
+    "impressum": "Impressum (Künye)",
+    "datenschutz": "Datenschutz (Gizlilik)",
+    "mentor": "Mentor olun",
+    "contact": "İletişim"
+  },
+  "mentorPage": {
+    "meta": {
+      "title": "Mentor olun – AbiturBuddy",
+      "description": "Oberstufe'deki öğrencilere haftalık plan ve stratejiyle eşlik edin. Abitur'u Almanya'da yüksek notla bitirmiş, Türkçe de konuşan üniversite öğrencileri için."
+    },
+    "eyebrow": "Üniversite öğrencileri için",
+    "title": "AbiturBuddy'de mentor olun",
+    "intro": "Oberstufe'nin nasıl işlediğini biliyorsunuz, çünkü kendiniz başarıyla bitirdiniz. Mentor olarak öğrencilerle her hafta çalışma planı yapar, takip eder ve velilerle Türkçe konuşursunuz.",
+    "whoTitle": "Kimi arıyoruz",
+    "who": [
+      "Abitur'u Almanya'da 1,5 veya daha iyi ortalamayla bitirmiş olmak",
+      "Oberstufe'yi Almanya'da okumuş olmak",
+      "Şu an üniversitede okuyor olmak",
+      "Akıcı Almanca ve velilerle konuşacak düzeyde Türkçe",
+      "Reşit olmayanlarla çalışıldığı için genişletilmiş adli sicil belgesi (erweitertes Führungszeugnis)"
+    ],
+    "whatTitle": "Ne yaparsınız",
+    "what": [
+      "Her öğrenciyle haftada 1 görüntülü görüşme",
+      "Haftalık plan hazırlamak ve hafta içinde takip etmek",
+      "Velilere kısa raporlar",
+      "Aynı anda en fazla 5-6 öğrenci"
+    ],
+    "processTitle": "Başvuru süreci",
+    "process": [
+      "Formu doldurun",
+      "Abitur belgenizi kontrol ediyoruz",
+      "Görüntülü deneme görüşmesi",
+      "Kısa eğitim (1-2 saat) ve mentor el kitabı"
+    ],
+    "formTitle": "Başvuru",
+    "formIntro": "2 iş günü içinde size dönüyoruz.",
+    "fields": {
+      "name": "Adınız soyadınız",
+      "email": "E-posta",
+      "uni": "Üniversite",
+      "subject": "Bölüm",
+      "abiYear": "Abitur yılı",
+      "abiGrade": "Abitur notu",
+      "abiGradeHint": "ör. 1,3",
+      "state": "Abitur'u aldığınız eyalet",
+      "turkish": "Türkçe düzeyiniz"
+    },
+    "turkishOptions": [
+      { "value": "muttersprache", "label": "Ana dil" },
+      { "value": "fliessend", "label": "Akıcı" },
+      { "value": "gut", "label": "İyi" },
+      { "value": "grundkenntnisse", "label": "Temel düzey" },
+      { "value": "keine", "label": "Yok" }
+    ],
+    "errors": {
+      "abiYear": "Lütfen 2023 gibi bir yıl girin.",
+      "abiGrade": "Lütfen 1,0 ile 4,0 arasında bir not girin, ör. 1,3."
+    },
+    "submit": "Başvuruyu gönder",
+    "successTitle": "Başvurunuz için teşekkürler!",
+    "successText": "2 iş günü içinde size dönüyoruz.",
+    "back": "Ana sayfaya dön"
+  },
+  "states": [
+    "Baden-Württemberg",
+    "Bayern",
+    "Berlin",
+    "Brandenburg",
+    "Bremen",
+    "Hamburg",
+    "Hessen",
+    "Mecklenburg-Vorpommern",
+    "Niedersachsen",
+    "Nordrhein-Westfalen",
+    "Rheinland-Pfalz",
+    "Saarland",
+    "Sachsen",
+    "Sachsen-Anhalt",
+    "Schleswig-Holstein",
+    "Thüringen"
+  ]
+}

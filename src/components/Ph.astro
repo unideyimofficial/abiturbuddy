@@ -1,0 +1,7 @@
+---
+/** Renders a settings value; values still containing [PLATZHALTER…] are highlighted. */
+import { isPlaceholder } from '../lib/i18n';
+interface Props { v: string }
+const { v } = Astro.props;
+---
+{isPlaceholder(v) ? <mark class="placeholder">{v}</mark> : v}

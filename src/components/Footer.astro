@@ -1,0 +1,29 @@
+---
+import { content, routes, settings, isPlaceholder, type Lang } from '../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = content[lang].footer;
+const email = settings.contactEmail;
+const emailIsPlaceholder = isPlaceholder(email);
+---
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <a href={routes.home[lang]} class="logo logo-light">Abitur<span>Buddy</span></a>
+      <p class="footer-tagline">{t.tagline}</p>
+    </div>
+    <nav aria-label={t.contact}>
+      <ul class="footer-links">
+        <li><a href={routes.mentor[lang]}>{t.mentor}</a></li>
+        <li><a href={routes.impressum[lang]}>{t.impressum}</a></li>
+        <li><a href={routes.datenschutz[lang]}>{t.datenschutz}</a></li>
+        <li>
+          {emailIsPlaceholder
+            ? <span class="placeholder">{t.contact}: {email}</span>
+            : <a href={`mailto:${email}`}>{t.contact}: {email}</a>}
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <div class="container footer-bottom">© {new Date().getFullYear()} AbiturBuddy</div>
+</footer>

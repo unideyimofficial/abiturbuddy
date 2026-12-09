@@ -1,0 +1,37 @@
+---
+import { content, routes, type Lang, type RouteKey } from '../lib/i18n';
+interface Props { lang: Lang; page: RouteKey; bilingual: boolean }
+const { lang, page, bilingual } = Astro.props;
+const t = content[lang].nav;
+const other: Lang = lang === 'de' ? 'tr' : 'de';
+const home = routes.home[lang];
+// Language switch keeps the visitor on the matching page where one exists.
+const switchHref = bilingual ? routes[page][other] : routes.home[other];
+const onHome = page === 'home';
+const a = (id: string) => (onHome ? `#${id}` : `${home}#${id}`);
+---
+<a class="skip-link" href="#inhalt">{t.skip}</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href={home} class="logo" aria-label={t.home}>Abitur<span>Buddy</span></a>
+    <nav class="main-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href={a('so-funktionierts')}>{t.how}</a></li>
+        <li><a href={a('pakete')}>{t.packages}</a></li>
+        <li><a href={a('faq')}>{t.faq}</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a
+        class="lang-switch"
+        href={switchHref}
+        hreflang={other}
+        lang={other}
+        aria-label={`${t.langLabel}: ${t.langSwitch}`}
+      >
+        <span class="lang-long">{t.langSwitch}</span><span class="lang-short">{t.langSwitchShort}</span>
+      </a>
+      <a class="btn btn-primary btn-small" href={a('vorgespraech')}>{t.cta}</a>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,73 @@
+---
+/**
+ * Wraps a form: honeypot, consent checkbox, submit button, success + error states.
+ * The actual sending is done by src/scripts/forms.ts (progressive enhancement: without JS
+ * the browser posts the form directly to FORM_ENDPOINT).
+ */
+import { content, routes, formEndpoint, type Lang } from '../../lib/i18n';
+interface Props {
+  lang: Lang;
+  formType: 'vorgespraech' | 'mentor';
+  id: string;
+  submitLabel: string;
+  successTitle: string;
+  successText: string;
+  extraErrors?: Record<string, string>;
+}
+const { lang, formType, id, submitLabel, successTitle, successText, extraErrors = {} } = Astro.props;
+const f = content[lang].form;
+const msgs: Record<string, string> = { ...f.errors, ...extraErrors };
+const dataMsgs = Object.fromEntries(Object.entries(msgs).map(([k, v]) => [`data-msg-${k.replace(/[A-Z]/g, (c) => '-' + c.toLowerCase())}`, v]));
+---
+<div class="form-wrap" data-form-wrap>
+  <form
+    id={id}
+    class="ab-form"
+    action={formEndpoint || undefined}
+    method="post"
+    novalidate
+    data-ab-form
+    data-endpoint={formEndpoint}
+    data-not-configured={f.notConfigured}
+    data-sending={f.sending}
+    {...dataMsgs}
+  >
+    <input type="hidden" name="form" value={formType} />
+    <input type="hidden" name="sprache_seite" value={lang} />
+    <!-- Honeypot: humans never see or fill this field. -->
+    <div class="hp" aria-hidden="true">
+      <label for={`${id}-website`}>Website</label>
+      <input id={`${id}-website`} type="text" name="website" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <div class="form-grid">
+      <slot />
+    </div>
+
+    <div class="field field-consent" data-field>
+      <label class="checkbox">
+        <input type="checkbox" name="einwilligung" value="ja" required aria-describedby={`${id}-consent-error`} />
+        <span>{f.consent} <a href={routes.datenschutz[lang]}>{f.consentLink}</a>. <span class="req" aria-hidden="true">*</span></span>
+      </label>
+      <p class="error" id={`${id}-consent-error`} aria-live="polite"></p>
+    </div>
+
+    <p class="form-summary error" role="alert" data-summary hidden></p>
+    <button type="submit" class="btn btn-primary btn-large">{submitLabel}</button>
+    <p class="hint small">* {f.required}</p>
+  </form>
+
+  <div class="form-success" data-success hidden tabindex="-1">
+    <div class="success-icon" aria-hidden="true">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    </div>
+    <h3>{successTitle}</h3>
+    <p>{successText}</p>
+    <p class="dev-note" data-dev-note hidden></p>
+  </div>
+</div>
+
+<script>
+  import { initForms } from '../../scripts/forms';
+  initForms();
+</script>

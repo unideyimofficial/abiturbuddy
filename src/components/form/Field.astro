@@ -1,0 +1,80 @@
+---
+interface Option { value: string; label: string }
+interface Props {
+  id: string;
+  name: string;
+  label: string;
+  type?: 'text' | 'email' | 'tel' | 'select' | 'radio';
+  required?: boolean;
+  requiredLabel: string;
+  options?: (Option | string)[];
+  selectLabel?: string;
+  hint?: string;
+  autocomplete?: string;
+  inputmode?: 'text' | 'numeric' | 'decimal' | 'tel' | 'email';
+  maxlength?: number;
+  /** extra client-side check in src/scripts/forms.ts: phone | abiYear | abiGrade */
+  validate?: 'phone' | 'abiYear' | 'abiGrade';
+  value?: string;
+}
+const {
+  id, name, label, type = 'text', required = false, requiredLabel, options = [], selectLabel,
+  hint, autocomplete, inputmode, maxlength = 200, validate, value,
+} = Astro.props;
+const opts = options.map((o) => (typeof o === 'string' ? { value: o, label: o } : o));
+const hintId = hint ? `${id}-hint` : undefined;
+const errId = `${id}-error`;
+const describedBy = [hintId, errId].filter(Boolean).join(' ');
+---
+{type === 'radio' ? (
+  <fieldset class="field field-radio" data-field>
+    <legend>
+      {label}{required && <span class="req" aria-hidden="true"> *</span>}
+      {required && <span class="sr-only"> ({requiredLabel})</span>}
+    </legend>
+    <div class="radio-group">
+      {opts.map((o, i) => (
+        <label class="radio">
+          <input
+            type="radio"
+            name={name}
+            value={o.value}
+            required={required}
+            checked={value ? value === o.value : undefined}
+            aria-describedby={i === 0 ? describedBy : undefined}
+          />
+          <span>{o.label}</span>
+        </label>
+      ))}
+    </div>
+    {hint && <p class="hint" id={hintId}>{hint}</p>}
+    <p class="error" id={errId} aria-live="polite"></p>
+  </fieldset>
+) : (
+  <div class="field" data-field>
+    <label for={id}>
+      {label}{required && <span class="req" aria-hidden="true"> *</span>}
+      {required && <span class="sr-only"> ({requiredLabel})</span>}
+    </label>
+    {type === 'select' ? (
+      <select id={id} name={name} required={required} aria-describedby={describedBy}>
+        <option value="">{selectLabel}</option>
+        {opts.map((o) => <option value={o.value} selected={value === o.value}>{o.label}</option>)}
+      </select>
+    ) : (
+      <input
+        id={id}
+        name={name}
+        type={type}
+        required={required}
+        autocomplete={autocomplete}
+        inputmode={inputmode}
+        maxlength={maxlength}
+        data-validate={validate}
+        aria-describedby={describedBy}
+      />
+    )}
+    {hint && <p class="hint" id={hintId}>{hint}</p>}
+    <p class="error" id={errId} aria-live="polite"></p>
+  </div>
+)}

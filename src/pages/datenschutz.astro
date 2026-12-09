@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import Ph from '../components/Ph.astro';
+import { settings } from '../lib/i18n';
+const c = settings.company;
+---
+<Base lang="de" title="Datenschutzerklärung – AbiturBuddy" description="Wie AbiturBuddy mit personenbezogenen Daten umgeht." page="datenschutz" bilingual={false}>
+  <section class="section legal">
+    <div class="container narrow">
+      <p class="draft-banner" role="note">
+        ENTWURF: Diese Datenschutzerklärung ist eine Vorlage. Platzhalter ausfüllen und den Text vor der
+        Veröffentlichung von einer fachkundigen Person prüfen lassen. Dies ist keine Rechtsberatung.
+      </p>
+      <h1>Datenschutzerklärung</h1>
+      <p lang="tr" class="legal-tr-note">Bu sayfa yasal zorunluluk gereği Almanca yayınlanır.</p>
+
+      <h2>1. Verantwortlicher</h2>
+      <p>
+        <Ph v={c.name} /><br />
+        <Ph v={c.street} /><br />
+        <Ph v={c.city} /><br />
+        E-Mail: <Ph v={c.email} />
+      </p>
+
+      <h2>2. Überblick</h2>
+      <p>
+        Diese Website setzt keine Tracking-Cookies und nutzt keine Analyse- oder Werbedienste von Dritten.
+        Schriftarten werden von unserem eigenen Server geladen, nicht von Google oder anderen Anbietern.
+        Personenbezogene Daten verarbeiten wir nur, wenn du uns über ein Formular schreibst, und beim
+        technischen Aufruf der Seite (Server-Logfiles).
+      </p>
+
+      <h2>3. Hosting und Server-Logfiles</h2>
+      <p>
+        Die Website wird gehostet bei: {settings.hosting}. Beim Aufruf der Seite verarbeitet der Hoster
+        technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp), um die
+        Seite auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+        (berechtigtes Interesse an einem sicheren und stabilen Betrieb).
+        <mark class="placeholder">[PLATZHALTER: Auftragsverarbeitungsvertrag mit Cloudflare und Grundlage für die Übermittlung in die USA (z. B. EU-US Data Privacy Framework) prüfen]</mark>
+      </p>
+
+      <h2>4. Anfrage für ein Vorgespräch und Mentor-Bewerbung</h2>
+      <p>
+        Wenn du eines unserer Formulare ausfüllst, verarbeiten wir die dort angegebenen Daten:
+      </p>
+      <ul>
+        <li>Vorgespräch: Name des Elternteils, E-Mail, Telefonnummer, Klassenstufe, Bundesland, gewünschtes Paket, optional Wunschstudium, bevorzugte Sprache. Name und Geburtsdatum der Schülerin oder des Schülers fragen wir nicht ab.</li>
+        <li>Mentor-Bewerbung: Name, E-Mail, Universität, Studiengang, Abiturjahr und -note, Bundesland, Türkischkenntnisse.</li>
+      </ul>
+      <p>
+        Zweck ist die Bearbeitung deiner Anfrage bzw. Bewerbung und die Kontaktaufnahme. Rechtsgrundlage ist
+        Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) und deine Einwilligung nach Art. 6 Abs. 1 lit. a
+        DSGVO, die du jederzeit mit Wirkung für die Zukunft widerrufen kannst.
+      </p>
+      <p>Empfänger der Formulardaten: <Ph v={settings.formProcessor} /></p>
+      <p>Speicherdauer: <mark class="placeholder">[PLATZHALTER: z. B. Löschung 6 Monate nach Abschluss der Anfrage, wenn kein Vertrag zustande kommt]</mark></p>
+
+      <h2>5. Deine Rechte</h2>
+      <p>
+        Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17),
+        Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21).
+        Eine erteilte Einwilligung kannst du jederzeit widerrufen. Schreib dazu an: <Ph v={c.email} />
+      </p>
+      <p>
+        Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der
+        Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen.
+        <mark class="placeholder">[PLATZHALTER: zuständige Behörde nach Sitz des Unternehmens prüfen]</mark>
+      </p>
+
+      <h2>6. Stand</h2>
+      <p><mark class="placeholder">[PLATZHALTER: Datum]</mark></p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,27 @@
+---
+import FormShell from './FormShell.astro';
+import Field from './Field.astro';
+import { content, type Lang } from '../../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = content[lang];
+const f = t.form;
+const req = f.required;
+---
+<FormShell
+  lang={lang}
+  formType="vorgespraech"
+  id="vorgespraech-form"
+  submitLabel={f.submit}
+  successTitle={f.successTitle}
+  successText={f.successText}
+>
+  <Field id="vg-name" name="eltern_name" label={f.fields.parentName} required requiredLabel={req} autocomplete="name" />
+  <Field id="vg-email" name="email" type="email" label={f.fields.email} required requiredLabel={req} autocomplete="email" inputmode="email" />
+  <Field id="vg-phone" name="telefon" type="tel" label={f.fields.phone} required requiredLabel={req} autocomplete="tel" inputmode="tel" validate="phone" maxlength={30} />
+  <Field id="vg-grade" name="klassenstufe" type="select" label={f.fields.grade} required requiredLabel={req} options={f.gradeOptions} selectLabel={f.select} />
+  <Field id="vg-state" name="bundesland" type="select" label={f.fields.state} required requiredLabel={req} options={t.states} selectLabel={f.select} value="Nordrhein-Westfalen" />
+  <Field id="vg-package" name="paket" type="select" label={f.fields.package} required requiredLabel={req} options={f.packageOptions} selectLabel={f.select} />
+  <Field id="vg-goal" name="wunschstudium" label={f.fields.goal} hint={f.fields.goalHint} requiredLabel={req} maxlength={100} />
+  <Field id="vg-lang" name="gespraechssprache" type="radio" label={f.fields.language} required requiredLabel={req} options={f.languageOptions} value={lang} />
+</FormShell>

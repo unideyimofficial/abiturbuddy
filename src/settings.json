@@ -1,0 +1,37 @@
+{
+  "_hinweis": "Zentrale Schalter. Texte stehen in src/content/de.json und src/content/tr.json.",
+
+  "showPrices": false,
+  "prices": {
+    "basis": "149 €",
+    "ziel": "249 €"
+  },
+
+  "showMentors": false,
+  "mentors": [
+    {
+      "_beispiel": "Nur echte Mentor:innen mit Einverständnis eintragen. Mindestens 3, dann showMentors auf true setzen.",
+      "name": "",
+      "studium": "",
+      "uni": "",
+      "abiturNote": ""
+    }
+  ],
+
+  "contactEmail": "[PLATZHALTER: kontakt@abiturbuddy.de]",
+
+  "company": {
+    "name": "[PLATZHALTER: Firmenname und Rechtsform]",
+    "street": "[PLATZHALTER: Straße und Hausnummer]",
+    "city": "[PLATZHALTER: PLZ und Ort]",
+    "representative": "[PLATZHALTER: Vertretungsberechtigte Person]",
+    "email": "[PLATZHALTER: E-Mail-Adresse]",
+    "phone": "[PLATZHALTER: Telefonnummer]",
+    "register": "[PLATZHALTER: Registergericht und Registernummer, falls vorhanden]",
+    "vatId": "[PLATZHALTER: USt-IdNr. nach § 27a UStG, falls vorhanden]",
+    "contentResponsible": "[PLATZHALTER: Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV, Name und Anschrift]"
+  },
+
+  "formProcessor": "[PLATZHALTER: Dienst, der die Formulardaten empfängt und speichert, z. B. Name, Sitz, Serverstandort]",
+  "hosting": "Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA (Cloudflare Pages)"
+}

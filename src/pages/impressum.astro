@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Ph from '../components/Ph.astro';
+import { settings } from '../lib/i18n';
+const c = settings.company;
+---
+<Base lang="de" title="Impressum – AbiturBuddy" description="Impressum von AbiturBuddy." page="impressum" bilingual={false}>
+  <section class="section legal">
+    <div class="container narrow">
+      <p class="draft-banner" role="note">
+        ENTWURF: Die markierten Platzhalter müssen vor der Veröffentlichung ausgefüllt und der Text rechtlich geprüft werden.
+        (Werte in <code>src/settings.json</code> → <code>company</code>.)
+      </p>
+      <h1>Impressum</h1>
+      <p lang="tr" class="legal-tr-note">Bu sayfa yasal zorunluluk gereği Almanca yayınlanır.</p>
+
+      <h2>Angaben gemäß § 5 DDG</h2>
+      <p>
+        <Ph v={c.name} /><br />
+        <Ph v={c.street} /><br />
+        <Ph v={c.city} />
+      </p>
+      <p>Vertreten durch: <Ph v={c.representative} /></p>
+
+      <h2>Kontakt</h2>
+      <p>
+        Telefon: <Ph v={c.phone} /><br />
+        E-Mail: <Ph v={c.email} />
+      </p>
+
+      <h2>Registereintrag</h2>
+      <p><Ph v={c.register} /></p>
+
+      <h2>Umsatzsteuer-ID</h2>
+      <p><Ph v={c.vatId} /></p>
+
+      <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+      <p><Ph v={c.contentResponsible} /></p>
+
+      <h2>Verbraucherstreitbeilegung</h2>
+      <p>
+        Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+        Verbraucherschlichtungsstelle teilzunehmen.
+        <mark class="placeholder">[PLATZHALTER: rechtlich prüfen]</mark>
+      </p>
+    </div>
+  </section>
+</Base>

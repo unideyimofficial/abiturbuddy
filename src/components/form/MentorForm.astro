@@ -1,0 +1,29 @@
+---
+import FormShell from './FormShell.astro';
+import Field from './Field.astro';
+import { content, type Lang } from '../../lib/i18n';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = content[lang];
+const m = t.mentorPage;
+const f = m.fields;
+const req = t.form.required;
+---
+<FormShell
+  lang={lang}
+  formType="mentor"
+  id="mentor-form"
+  submitLabel={m.submit}
+  successTitle={m.successTitle}
+  successText={m.successText}
+  extraErrors={m.errors}
+>
+  <Field id="mf-name" name="name" label={f.name} required requiredLabel={req} autocomplete="name" />
+  <Field id="mf-email" name="email" type="email" label={f.email} required requiredLabel={req} autocomplete="email" inputmode="email" />
+  <Field id="mf-uni" name="universitaet" label={f.uni} required requiredLabel={req} autocomplete="organization" />
+  <Field id="mf-subject" name="studiengang" label={f.subject} required requiredLabel={req} />
+  <Field id="mf-year" name="abiturjahr" label={f.abiYear} required requiredLabel={req} inputmode="numeric" validate="abiYear" maxlength={4} />
+  <Field id="mf-grade" name="abiturnote" label={f.abiGrade} hint={f.abiGradeHint} required requiredLabel={req} inputmode="decimal" validate="abiGrade" maxlength={3} />
+  <Field id="mf-state" name="bundesland" type="select" label={f.state} required requiredLabel={req} options={t.states} selectLabel={t.form.select} />
+  <Field id="mf-turkish" name="tuerkisch" type="select" label={f.turkish} required requiredLabel={req} options={m.turkishOptions} selectLabel={t.form.select} />
+</FormShell>
