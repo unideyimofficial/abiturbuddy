@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
 import MentorForm from './form/MentorForm.astro';
-import { content, routes, type Lang } from '../lib/i18n';
+import ContactBox from './form/ContactBox.astro';
+import { content, routes, settings, type Lang } from '../lib/i18n';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = content[lang];
@@ -38,8 +39,14 @@ const m = t.mentorPage;
   <section class="section section-tint form-section" id="bewerbung" aria-labelledby="mentor-form-title">
     <div class="container narrow">
       <h2 id="mentor-form-title">{m.formTitle}</h2>
-      <p class="section-intro">{m.formIntro}</p>
-      <MentorForm lang={lang} />
+      {settings.formsEnabled ? (
+        <>
+          <p class="section-intro">{m.formIntro}</p>
+          <MentorForm lang={lang} />
+        </>
+      ) : (
+        <ContactBox lang={lang} kind="mentor" />
+      )}
       <p class="back-link"><a href={routes.home[lang]}>← {m.back}</a></p>
     </div>
   </section>

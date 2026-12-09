@@ -1,0 +1,18 @@
+---
+/** Shown instead of a form while settings.formsEnabled is false: contact by e-mail, nothing is collected on the site. */
+import Icon from '../Icon.astro';
+import { content, settings, type Lang } from '../../lib/i18n';
+interface Props { lang: Lang; kind: 'vorgespraech' | 'mentor' }
+const { lang, kind } = Astro.props;
+const f = content[lang].form;
+const email = settings.contactEmail;
+const subject = kind === 'mentor' ? f.mentorContactSubject : f.contactSubject;
+const text = kind === 'mentor' ? f.mentorContactText : f.contactText;
+---
+<div class="contact-box">
+  <p>{text}</p>
+  <a class="btn btn-primary btn-large" href={`mailto:${email}?subject=${encodeURIComponent(subject)}`}>
+    <Icon name="chat" size={20} />{f.contactButton}
+  </a>
+  <p class="contact-email">{email}</p>
+</div>

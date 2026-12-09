@@ -39,6 +39,7 @@ JSON'da metin çift tırnak içinde yazılır; metnin içinde çift tırnak gere
 
 | Ayar | Ne yapar |
 | --- | --- |
+| `formsEnabled` | `false` iken (şu anki durum) sitede form yoktur; ön görüşme ve mentor bölümlerinde `contactEmail` adresine e-posta bağlantısı çıkar ve Datenschutz buna göre e-posta iletişimini anlatır. `true` yapmadan önce `FORM_ENDPOINT` ayarlayın. |
 | `showPrices` | `true` olunca paket kartlarında `prices` içindeki fiyatlar görünür. `false` iken "Ücreti ön görüşmede konuşuyoruz" yazar. Varsayılan: `false`. |
 | `prices` | Paket fiyatları (`basis` = Temel, `ziel` = Hedef Bölüm). |
 | `showMentors` | `true` olunca Mentorlar bölümü görünür. Yalnızca adı, bölümü ve üniversitesi dolu kayıtlar gösterilir. Varsayılan: `false`. |

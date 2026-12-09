@@ -162,11 +162,11 @@
       },
       {
         "q": "İptal koşulları nedir?",
-        "a": "[YER TUTUCU: İptal süresi ve asgari süre belirlenecek, ör. „her ay iptal edilebilir“.] Kesin koşulları, karar vermenizden önce ön görüşmede konuşuyoruz."
+        "a": "İptal dahil kesin koşulları, karar vermenizden önce ön görüşmede konuşuyoruz."
       },
       {
         "q": "Verilerimiz ne oluyor?",
-        "a": "Formda yalnızca ön görüşme için gereken bilgileri istiyoruz; çocuğunuzun adını veya doğum tarihini sormuyoruz. Sitede izleme çerezi ve reklam aracı yoktur. Ayrıntılar Gizlilik Politikası'nda (Datenschutzerklärung)."
+        "a": "Sitede izleme çerezi ve reklam aracı yoktur. Ön görüşme için yalnızca sizin iletişim bilgilerinize ihtiyacımız var; çocuğunuzun adını veya doğum tarihini sormuyoruz. Ayrıntılar Gizlilik Politikası'nda (Datenschutzerklärung)."
       },
       {
         "q": "Ön görüşme ücretli mi?",
@@ -214,6 +214,12 @@
     },
     "successTitle": "Teşekkürler, talebiniz bize ulaştı!",
     "successText": "Ön görüşme için bir zaman belirlemek üzere 2 iş günü içinde sizi arıyoruz.",
+    "contactTitle": "Ön görüşme isteyin",
+    "contactText": "Bize kısa bir e-posta yazmanız yeterli: çocuğunuzun sınıfı, eyaletiniz ve size ulaşabileceğimiz bir telefon numarası. 2 iş günü içinde size dönüyoruz.",
+    "contactButton": "E-posta yazın",
+    "contactSubject": "AbiturBuddy ön görüşme",
+    "mentorContactText": "Üniversitenizi, bölümünüzü, Abitur yılınızı ve notunuzu ve Türkçe düzeyinizi yazdığınız kısa bir e-posta gönderin. 2 iş günü içinde size dönüyoruz.",
+    "mentorContactSubject": "AbiturBuddy mentor başvurusu",
     "notConfigured": "Geliştirme notu: FORM_ENDPOINT ayarlanmadı, veriler gönderilmedi."
   },
   "mentorTeaser": {

@@ -18,10 +18,10 @@ for (const f of files) {
   const ph = html.match(/\[(PLATZHALTER|YER TUTUCU)[^\]]*\]/g);
   if (ph) problems.push(`${rel}: ${ph.length} Platzhalter, z. B. ${ph[0]}`);
   if (html.includes('class="draft-banner"')) problems.push(`${rel}: ENTWURF-Hinweis noch sichtbar (draft-banner entfernen)`);
-  if (html.includes('data-endpoint=""')) problems.push(`${rel}: FORM_ENDPOINT ist beim Build nicht gesetzt`);
+  if (html.includes('data-ab-form') && html.includes('data-endpoint=""')) problems.push(`${rel}: FORM_ENDPOINT ist beim Build nicht gesetzt`);
 }
 if (problems.length) {
   console.error('Noch nicht bereit für den Livegang:\n- ' + problems.join('\n- '));
   process.exit(1);
 }
-console.log(`OK: ${files.length} Seiten ohne Platzhalter, FORM_ENDPOINT gesetzt.`);
+console.log(`OK: ${files.length} Seiten ohne Platzhalter; Formulare haben einen Endpoint oder sind ausgeschaltet.`);

@@ -164,11 +164,11 @@
       },
       {
         "q": "Wie kann ich kündigen?",
-        "a": "[PLATZHALTER: Kündigungsfrist und Mindestlaufzeit festlegen, z. B. „monatlich kündbar“.] Die genauen Bedingungen besprechen wir im Vorgespräch, bevor ihr euch entscheidet."
+        "a": "Die genauen Bedingungen, auch zur Kündigung, besprechen wir im Vorgespräch, bevor ihr euch entscheidet."
       },
       {
         "q": "Was passiert mit unseren Daten?",
-        "a": "Wir fragen im Formular nur nach den Angaben, die wir für das Vorgespräch brauchen, also nicht nach deinem Namen oder Geburtsdatum. Es gibt keine Tracking-Cookies und keine Werbe-Tools. Mehr dazu in der Datenschutzerklärung."
+        "a": "Diese Website setzt keine Tracking-Cookies und keine Werbe-Tools ein. Für das Vorgespräch brauchen wir nur Kontaktdaten der Eltern, nicht deinen Namen oder dein Geburtsdatum. Mehr dazu in der Datenschutzerklärung."
       },
       {
         "q": "Was kostet das Vorgespräch?",
@@ -216,6 +216,12 @@
     },
     "successTitle": "Danke, die Anfrage ist da!",
     "successText": "Wir rufen innerhalb von 2 Werktagen an, um einen Termin für das Vorgespräch zu finden.",
+    "contactTitle": "Vorgespräch anfragen",
+    "contactText": "Deine Eltern können uns einfach eine E-Mail schreiben, mit Klassenstufe, Bundesland und einer Telefonnummer. Wir melden uns innerhalb von 2 Werktagen.",
+    "contactButton": "E-Mail schreiben",
+    "contactSubject": "Vorgespräch AbiturBuddy",
+    "mentorContactText": "Schick uns eine kurze E-Mail mit Universität, Studiengang, Abiturjahr und -note und deinen Türkischkenntnissen. Wir melden uns innerhalb von 2 Werktagen.",
+    "mentorContactSubject": "Bewerbung Mentor:in AbiturBuddy",
     "notConfigured": "Hinweis für die Entwicklung: FORM_ENDPOINT ist nicht gesetzt, die Daten wurden nicht gesendet."
   },
   "mentorTeaser": {

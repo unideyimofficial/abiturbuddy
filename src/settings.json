@@ -1,6 +1,8 @@
 {
   "_hinweis": "Zentrale Schalter. Texte stehen in src/content/de.json und src/content/tr.json.",
 
+  "formsEnabled": false,
+
   "showPrices": false,
   "prices": {
     "basis": "149 €",
